@@ -1,0 +1,3 @@
+# Manbot v1 uses only the Python 3.12 standard library.
+# There are no third-party dependencies to install.
+# (If you run the test suite, unittest ships with Python — nothing extra needed.)
